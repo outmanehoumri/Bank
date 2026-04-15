@@ -23,6 +23,6 @@ Analyse comparative de plusieurs modèles de Machine Learning pour prédire si u
 | Gradient Boosting   | 0.7953   | 0.7814    | 0.7938 | 0.7875   | 0.8716 |
 | SVM                 | 0.7788   | 0.76      | 0.79   | 0.77     | -       |
 
-*(Voir le rapport complet pour tous les détails et matrices de confusion)*
+*(Voir le rapport complet (en anglais) dans mon linkedin pour tous les détails et matrices de confusion)*
 
 ## 📁 Structure du projet
